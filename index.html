@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บ้านเครื่องหมายข้าราชการ | เหรียญที่ระลึกและเครื่องหมายประดับชุดข้าราชการ</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Thai"', 'Inter', 'sans-serif'],
+            serif: ['"Playfair Display"', '"Noto Sans Thai"', 'serif'],
+          },
+          colors: {
+            royal: {
+              950: '#070B16',
+              900: '#0D1528',
+              800: '#16223F',
+              700: '#203159',
+            },
+            gold: {
+              100: '#FBF6E8',
+              200: '#F4E6BE',
+              300: '#E7CB80',
+              400: '#D8B152',
+              500: '#C59632',
+              600: '#A6781E',
+            },
+            ivory: '#FAF8F3',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans Thai', sans-serif;
+      background-color: #FAF8F3;
+      color: #1A202C;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F4E6BE 0%, #D8B152 50%, #A6781E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-shimmer-bg {
+      background: linear-gradient(135deg, #D8B152 0%, #C59632 55%, #A6781E 100%);
+    }
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -12px rgba(13, 21, 40, 0.14);
+      border-color: rgba(216, 177, 82, 0.7);
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1ede4;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #c59632;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-300 selection:text-royal-950">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-royal-950 text-gold-200 text-xs sm:text-sm py-2 px-4 text-center border-b border-gold-500/20">
+    <span class="inline-flex items-center gap-2 flex-wrap justify-center">
+      <span>หน้าเว็บต้นแบบ (Prototype) • ศูนย์รวมเหรียญที่ระลึกและเครื่องหมายประดับชุดข้าราชการ</span>
+    </span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 bg-royal-900/95 backdrop-blur-md border-b border-gold-500/25 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand Logo Slot -->
+        <a href="#hero" class="flex items-center gap-3 min-w-0 group">
+          <div id="brand-logo-box" class="w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-gold-400/60 bg-royal-800 flex items-center justify-center shrink-0 overflow-hidden shadow-inner">
+            <svg class="w-6 h-6 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="14" r="6" />
+              <path d="M9 9L7 3h10l-2 6" />
+              <path d="M12 11v6M9.5 14h5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="text-base sm:text-lg font-bold tracking-wide gold-gradient-text truncate">บ้านเครื่องหมายข้าราชการ</div>
+            <div class="text-[11px] text-slate-300 tracking-wider uppercase hidden sm:block">Royal Insignia &amp; Commemorative Medals</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-200">
+          <a href="#catalog" class="hover:text-gold-300 transition-colors">สินค้าทั้งหมด</a>
+          <a href="#reviews" class="hover:text-gold-300 transition-colors">รีวิวลูกค้า</a>
+          <a href="#tracking" class="hover:text-gold-300 transition-colors">ติดตามพัสดุ</a>
+          <button id="open-upload-modal-nav" type="button" class="text-gold-300 hover:text-gold-200 transition-colors inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            ทดลองอัปโหลดรูป
+          </button>
+          <button id="open-admin-modal-nav" type="button" class="px-3 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-200 hover:bg-gold-500/30 transition-colors inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+            จัดการหลังบ้าน (Admin)
+          </button>
+        </nav>
+
+        <!-- Actions: Cart & Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button id="cart-toggle-btn" type="button" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gold-500/15 hover:bg-gold-500/25 border border-gold-400/50 text-gold-200 text-sm font-medium transition">
+            <svg class="w-5 h-5 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span class="hidden sm:inline">ตะกร้าสินค้า</span>
+            <span id="cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full gold-shimmer-bg text-royal-950 text-xs font-bold">0</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="เมนู" class="md:hidden p-2 rounded-lg text-slate-200 hover:bg-royal-800 border border-slate-700">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Nav -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-royal-800 space-y-2 text-sm text-slate-200">
+        <a href="#catalog" class="block px-3 py-2 rounded-lg hover:bg-royal-800">สินค้าทั้งหมด (15 รายการ)</a>
+        <a href="#reviews" class="block px-3 py-2 rounded-lg hover:bg-royal-800">รีวิวจากลูกค้า</a>
+        <a href="#tracking" class="block px-3 py-2 rounded-lg hover:bg-royal-800">ติดตามสถานะพัสดุ</a>
+        <button id="open-upload-modal-mobile" type="button" class="w-full text-left px-3 py-2 rounded-lg text-gold-300 hover:bg-royal-800">ทดลองอัปโหลดโลโก้ / แบนเนอร์ / รูปสินค้า</button>
+        <button id="open-admin-modal-mobile" type="button" class="w-full text-left px-3 py-2 rounded-lg bg-gold-500/15 text-gold-200 font-semibold hover:bg-gold-500/25">จัดการหลังบ้าน (Admin)</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative bg-royal-900 text-white overflow-hidden">
+    <div id="hero-custom-banner" class="absolute inset-0 bg-cover bg-center opacity-25 hidden"></div>
+    <div class="absolute inset-0 bg-gradient-to-br from-royal-950 via-royal-900/95 to-royal-800/90"></div>
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-gold-500/10 blur-3xl pointer-events-none"></div>
+    <div class="absolute -left-24 bottom-0 w-72 h-72 rounded-full bg-gold-400/10 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-400/40 text-gold-300 text-xs sm:text-sm font-medium">
+            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+            งานประณีตระดับพรีเมียม • ประดับชุดข้าราชการอย่างสมเกียรติ
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+            <span class="gold-gradient-text">บ้านเครื่องหมายข้าราชการ</span><br />
+            <span class="text-white/95 font-medium text-2xl sm:text-3xl lg:text-4xl">ศูนย์รวมเหรียญที่ระลึกครบ 5 หมวดหมู่</span>
+          </h1>
+          <p class="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+            คัดสรรเหรียญที่ระลึกประดับชุดข้าราชการ 5 ประเภทหลัก ได้แก่ เหรียญทอง เหรียญน้ำเงิน เหรียญม่วง เหรียญฟ้า และเหรียญเงินเกียรติยศ พร้อมรายละเอียดคมชัด แพรแถบมาตรฐาน และบริการจัดส่งด่วนทั่วประเทศ
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#catalog" class="inline-flex items-center gap-2 px-6 py-3 rounded-full gold-shimmer-bg text-royal-950 font-semibold text-sm sm:text-base shadow-lg shadow-gold-500/20 hover:brightness-105 transition">
+              เลือกชมสินค้าทั้งหมด
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <button id="open-upload-modal-hero" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-gold-400/40 bg-royal-800/70 hover:bg-royal-800 text-gold-200 text-sm sm:text-base font-medium transition">
+              อัปโหลดโลโก้ / แบนเนอร์ของคุณ
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Showcase Card (5 Medal Types Preview) -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl border border-gold-400/30 bg-royal-950/65 backdrop-blur-md p-6 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-gold-500/20 pb-3 mb-4">
+              <span class="text-xs uppercase tracking-widest text-gold-300 font-semibold">หมวดหมู่เหรียญที่ระลึก</span>
+              <span id="hero-cat-summary" class="text-xs text-slate-400">5 ประเภท • 15 รูปแบบ</span>
+            </div>
+            <div class="grid grid-cols-5 gap-2 text-center" id="hero-category-shortcuts">
+              <!-- Populated by JS -->
+            </div>
+            <div class="mt-5 pt-4 border-t border-gold-500/20 grid grid-cols-3 gap-3 text-center">
+              <div>
+                <div class="text-lg font-bold text-gold-300">100%</div>
+                <div class="text-[11px] text-slate-400">เกรดพรีเมียม</div>
+              </div>
+              <div>
+                <div class="text-lg font-bold text-gold-300">15 แบบ</div>
+                <div class="text-[11px] text-slate-400">พร้อมจัดส่ง</div>
+              </div>
+              <div>
+                <div class="text-lg font-bold text-gold-300">4.9 ★</div>
+                <div class="text-[11px] text-slate-400">ความพึงพอใจ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Section -->
+  <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-600">Curated Collection</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-royal-900 mt-1">รายการเหรียญที่ระลึกประดับชุดข้าราชการ</h2>
+        <p class="text-sm text-slate-600 mt-1">เลือกชมตามหมวดหมู่ ค้นหาชื่อรุ่น หรือกดดูรายละเอียดเพื่อเลือกแบบติดเข็ม/แม่เหล็ก</p>
+      </div>
+
+      <!-- Search & Sort -->
+      <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+        <div class="relative flex-1 sm:w-72">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input id="search-input" type="text" placeholder="ค้นหาชื่อเหรียญ, รุ่น, ประเภท..." class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold-400 focus:border-gold-500" />
+          <button id="clear-search-btn" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 text-xs font-bold">✕</button>
+        </div>
+        <select id="sort-select" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-gold-400">
+          <option value="default">เรียงตามหมวดหมู่</option>
+          <option value="price-asc">ราคา: ต่ำ → สูง</option>
+          <option value="price-desc">ราคา: สูง → ต่ำ</option>
+          <option value="popular">ยอดนิยม</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto pb-3 mb-8">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Product Count Info -->
+    <div class="flex items-center justify-between text-xs sm:text-sm text-slate-500 mb-5">
+      <span id="product-count-label">แสดงสินค้า 15 รายการ</span>
+      <span class="text-slate-400">* ภาพตัวอย่างสามารถอัปโหลดเปลี่ยนเป็นภาพจริงของคุณได้</span>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden text-center py-16 bg-white rounded-2xl border border-dashed border-slate-300">
+      <div class="text-3xl mb-2">🔍</div>
+      <h3 class="text-lg font-semibold text-royal-900">ไม่พบสินค้าที่ตรงกับคำค้นหา</h3>
+      <p class="text-sm text-slate-500 mt-1 mb-4">ลองเปลี่ยนคำค้นหา หรือเลือกดูสินค้าทั้งหมด</p>
+      <button id="reset-filters-btn" type="button" class="px-5 py-2 rounded-full bg-royal-900 text-gold-200 text-sm font-medium hover:bg-royal-800 transition">แสดงสินค้าทั้งหมด</button>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section id="reviews" class="bg-royal-900 text-white py-14 sm:py-16 border-y border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Verified Testimonials</span>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1">รีวิวจากข้าราชการและลูกค้าที่ไว้วางใจ</h2>
+        </div>
+        <button id="open-review-modal-btn" type="button" class="self-start sm:self-auto px-5 py-2.5 rounded-full border border-gold-400/50 text-gold-200 hover:bg-gold-500/15 text-sm font-medium transition">
+          + เขียนรีวิวสินค้า
+        </button>
+      </div>
+
+      <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Tracking Section -->
+  <section id="tracking" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+    <div class="bg-white rounded-3xl border border-gold-400/35 shadow-xl p-6 sm:p-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold-600">Order Tracking</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-royal-900">ติดตามสถานะพัสดุ</h2>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            ตรวจสอบสถานะการจัดส่งเหรียญที่ระลึกของคุณได้ทันที กรอกเลขคำสั่งซื้อหรือเลขพัสดุ (เช่น <button type="button" data-sample-track="TH1001" class="sample-track-btn font-semibold text-royal-900 underline decoration-gold-500">TH1001</button> หรือ <button type="button" data-sample-track="TH1002" class="sample-track-btn font-semibold text-royal-900 underline decoration-gold-500">TH1002</button>)
+          </p>
+          <form id="tracking-form" class="flex gap-2 pt-1">
+            <input id="tracking-input" type="text" placeholder="กรอกเลขพัสดุ เช่น TH1001" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400" />
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-royal-900 hover:bg-royal-800 text-gold-200 text-sm font-semibold transition shrink-0">ตรวจสอบ</button>
+          </form>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div id="tracking-result" class="rounded-2xl bg-ivory border border-slate-200 p-6">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-royal-950 text-slate-300 border-t border-gold-500/20 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div>
+        <span class="font-bold text-gold-300">บ้านเครื่องหมายข้าราชการ</span>
+        <span class="text-slate-500 ml-2">• ต้นแบบหน้าร้านค้าออนไลน์ (Prototype)</span>
+      </div>
+      <div class="text-xs text-slate-400 text-center sm:text-right">
+        พร้อมต่อยอดเชื่อมต่อระบบชำระเงินและคลังสินค้าในขั้นตอนถัดไป
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div id="cart-overlay" class="fixed inset-0 z-50 hidden">
+    <div id="cart-backdrop" class="absolute inset-0 bg-royal-950/60 backdrop-blur-sm"></div>
+    <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="px-6 py-4 bg-royal-900 text-white flex items-center justify-between border-b border-gold-500/30">
+        <div>
+          <h3 class="text-lg font-bold text-gold-300">ตะกร้าสินค้าของคุณ</h3>
+          <p id="cart-drawer-subtitle" class="text-xs text-slate-300">0 รายการในตะกร้า</p>
+        </div>
+        <button id="close-cart-btn" type="button" class="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-royal-800">✕</button>
+      </div>
+
+      <!-- Cart Items -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Summary -->
+      <div class="border-t border-slate-200 bg-ivory p-6 space-y-4">
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between text-slate-600">
+            <span>ยอดรวมสินค้า</span>
+            <span id="summary-subtotal">฿0</span>
+          </div>
+          <div class="flex justify-between text-slate-600">
+            <span>ค่าจัดส่ง (EMS / ด่วน)</span>
+            <span id="summary-shipping">฿50</span>
+          </div>
+          <div class="flex justify-between text-base font-bold text-royal-900 pt-2 border-t border-slate-200">
+            <span>ยอดสุทธิ</span>
+            <span id="summary-total" class="text-gold-600">฿0</span>
+          </div>
+        </div>
+
+        <button id="checkout-btn" type="button" class="w-full py-3 rounded-xl gold-shimmer-bg text-royal-950 font-bold text-sm shadow-md hover:brightness-105 transition disabled:opacity-40 disabled:cursor-not-allowed">
+          ดำเนินการสั่งซื้อ
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="product-modal-backdrop" class="absolute inset-0 bg-royal-950/65 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-gold-400/30 z-10 max-h-[90vh] overflow-y-auto">
+      <button id="close-product-modal" type="button" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 border border-slate-200 text-slate-700 hover:bg-slate-100 flex items-center justify-center font-bold">✕</button>
+      <div id="product-modal-body" class="grid sm:grid-cols-2">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="checkout-modal-backdrop" class="absolute inset-0 bg-royal-950/65 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-gold-400/30 z-10 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+        <div>
+          <h3 class="text-xl font-bold text-royal-900">ยืนยันคำสั่งซื้อ (ต้นแบบ)</h3>
+          <p class="text-xs text-slate-500">ทดสอบกรอกข้อมูลจัดส่งและสร้างเลขติดตามพัสดุ</p>
+        </div>
+        <button id="close-checkout-modal" type="button" class="p-1.5 text-slate-400 hover:text-slate-700 font-bold">✕</button>
+      </div>
+
+      <form id="checkout-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">ชื่อ-นามสกุล ผู้รับ *</label>
+          <input id="cust-name" type="text" required placeholder="เช่น นายสมชาย ใจดี" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">เบอร์โทรศัพท์ *</label>
+          <input id="cust-phone" type="tel" required placeholder="08X-XXX-XXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">ที่อยู่สำหรับจัดส่ง *</label>
+          <textarea id="cust-address" rows="2" required placeholder="บ้านเลขที่ ถนน แขวง/ตำบล เขต/อำเภอ จังหวัด รหัสไปรษณีย์" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400"></textarea>
+        </div>
+
+        <div class="rounded-xl bg-ivory border border-gold-400/40 p-4">
+          <div class="text-xs font-semibold text-royal-900 mb-2">ช่องทางชำระเงิน (รอเชื่อมต่อระบบจริง)</div>
+          <div class="space-y-2 text-sm">
+            <label class="flex items-center gap-2.5 cursor-pointer">
+              <input type="radio" name="paymentMethod" value="โอนเงิน / พร้อมเพย์ QR" checked class="accent-amber-600" />
+              <span>โอนเงินผ่านธนาคาร / พร้อมเพย์ QR (เพิ่มเลขบัญชีภายหลัง)</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer">
+              <input type="radio" name="paymentMethod" value="เก็บเงินปลายทาง (COD)" class="accent-amber-600" />
+              <span>เก็บเงินปลายทาง (COD)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-200 text-sm">
+          <span class="font-semibold text-slate-700">ยอดชำระสุทธิ</span>
+          <span id="checkout-total-display" class="text-lg font-bold text-gold-600">฿0</span>
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-xl gold-shimmer-bg text-royal-950 font-bold text-sm shadow-md hover:brightness-105 transition">
+          ยืนยันสั่งซื้อ (สร้างรหัสติดตามพัสดุทดสอบ)
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Upload Custom Assets Modal -->
+  <div id="upload-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="upload-modal-backdrop" class="absolute inset-0 bg-royal-950/65 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-gold-400/30 z-10 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+        <div>
+          <h3 class="text-xl font-bold text-royal-900">ทดลองอัปโหลดภาพของคุณ</h3>
+          <p class="text-xs text-slate-500">ดูตัวอย่างเมื่อใส่โลโก้ แบนเนอร์ หรือภาพสินค้าจริงบนหน้าเว็บ</p>
+        </div>
+        <button id="close-upload-modal" type="button" class="p-1.5 text-slate-400 hover:text-slate-700 font-bold">✕</button>
+      </div>
+
+      <div class="space-y-5 text-sm">
+        <div>
+          <label class="block font-semibold text-royal-900 mb-1.5">1. อัปโหลดโลโก้ร้าน (แสดงที่มุมบนซ้าย)</label>
+          <input id="upload-logo-input" type="file" accept="image/*" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-royal-900 file:text-gold-200 hover:file:bg-royal-800 cursor-pointer" />
+        </div>
+        <div>
+          <label class="block font-semibold text-royal-900 mb-1.5">2. อัปโหลดภาพแบนเนอร์หลัก (พื้นหลังส่วน Hero)</label>
+          <input id="upload-banner-input" type="file" accept="image/*" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-royal-900 file:text-gold-200 hover:file:bg-royal-800 cursor-pointer" />
+        </div>
+        <div>
+          <label class="block font-semibold text-royal-900 mb-1.5">3. ทดลองเปลี่ยนภาพสินค้า</label>
+          <select id="upload-product-select" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm mb-2">
+          </select>
+          <input id="upload-product-input" type="file" accept="image/*" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-gold-500 file:text-royal-950 hover:file:bg-gold-400 cursor-pointer" />
+        </div>
+        <div class="pt-2 flex justify-end">
+          <button id="done-upload-btn" type="button" class="px-5 py-2.5 rounded-xl bg-royal-900 text-gold-200 font-semibold hover:bg-royal-800 transition">เสร็จสิ้น</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Write Review Modal -->
+  <div id="review-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="review-modal-backdrop" class="absolute inset-0 bg-royal-950/65 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-gold-400/30 z-10">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
+        <h3 class="text-lg font-bold text-royal-900">เขียนรีวิวร้านค้า</h3>
+        <button id="close-review-modal" type="button" class="p-1.5 text-slate-400 hover:text-slate-700 font-bold">✕</button>
+      </div>
+      <form id="review-form" class="space-y-4 text-sm">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">ชื่อผู้รีวิว *</label>
+          <input id="rev-name" type="text" required placeholder="เช่น ว่าที่ ร.ต. กิตติพงษ์" class="w-full px-3.5 py-2 rounded-xl border border-slate-300" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">คะแนนความพึงพอใจ</label>
+          <select id="rev-rating" class="w-full px-3.5 py-2 rounded-xl border border-slate-300">
+            <option value="5">★★★★★ (5 ดาว - ยอดเยี่ยม)</option>
+            <option value="4">★★★★☆ (4 ดาว - ดีมาก)</option>
+            <option value="3">★★★☆☆ (3 ดาว - ปานกลาง)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">ความคิดเห็น *</label>
+          <textarea id="rev-text" rows="3" required placeholder="แบ่งปันความประทับใจเกี่ยวกับสินค้าและบริการ..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl gold-shimmer-bg text-royal-950 font-bold">ส่งรีวิว</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div id="admin-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="admin-login-backdrop" class="absolute inset-0 bg-royal-950/75 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-sm w-full p-6 sm:p-7 shadow-2xl border border-gold-400/40 z-10">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
+        <div>
+          <h3 class="text-lg font-bold text-royal-900">เข้าสู่ระบบหลังบ้าน (Admin)</h3>
+          <p class="text-xs text-slate-500">กรุณากรอกรหัสผ่านผู้ดูแลระบบ</p>
+        </div>
+        <button id="close-admin-login" type="button" class="p-1.5 text-slate-400 hover:text-slate-700 font-bold">✕</button>
+      </div>
+      <form id="admin-login-form" class="space-y-4">
+        <div>
+          <label for="admin-pin-input" class="block text-xs font-semibold text-slate-700 mb-1.5">รหัสผ่าน Admin</label>
+          <input id="admin-pin-input" type="password" inputmode="numeric" required placeholder="กรอกรหัสผ่าน 6 หลัก" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm tracking-widest focus:outline-none focus:ring-2 focus:ring-gold-400" />
+          <p id="admin-login-error" class="hidden text-xs text-rose-600 mt-1.5">รหัสผ่านไม่ถูกต้อง กรุณาลองใหม่อีกครั้ง</p>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl gold-shimmer-bg text-royal-950 font-bold text-sm hover:brightness-105 transition shadow">
+          เข้าสู่ระบบหลังบ้าน
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Panel Modal (Simulated Backend) -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="admin-modal-backdrop" class="absolute inset-0 bg-royal-950/70 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-5xl w-full shadow-2xl border border-gold-400/40 z-10 max-h-[92vh] flex flex-col overflow-hidden">
+      <!-- Admin Header -->
+      <div class="px-6 py-4 bg-royal-900 text-white flex flex-wrap items-center justify-between gap-3 border-b border-gold-500/30">
+        <div>
+          <h3 class="text-lg sm:text-xl font-bold text-gold-300">จัดการหลังบ้าน (Admin Demo)</h3>
+          <p class="text-xs text-slate-300">จัดการสินค้า อัปโหลดภาพ ดูรายการสั่งซื้อเพื่อคีย์ส่งขนส่ง และอัปเดตสถานะพัสดุ</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="admin-logout-btn" type="button" class="px-3 py-1.5 rounded-lg border border-gold-400/40 text-gold-200 hover:bg-royal-800 text-xs font-medium transition">ล็อกเอาต์</button>
+          <button id="admin-reset-btn" type="button" class="px-3 py-1.5 rounded-lg border border-rose-400/50 text-rose-200 hover:bg-rose-500/20 text-xs font-medium transition">รีเซ็ตข้อมูลเริ่มต้น</button>
+          <button id="close-admin-modal" type="button" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-royal-800 font-bold">✕</button>
+        </div>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="px-6 pt-3 bg-ivory border-b border-slate-200 flex items-center gap-2 overflow-x-auto">
+        <button type="button" data-admin-tab="products" class="admin-tab-btn shrink-0 px-4 py-2 text-sm font-semibold rounded-t-xl border-b-2 border-gold-500 text-royal-900 bg-white">สินค้าและอัปโหลดภาพ</button>
+        <button type="button" data-admin-tab="categories" class="admin-tab-btn shrink-0 px-4 py-2 text-sm font-medium rounded-t-xl border-b-2 border-transparent text-slate-500 hover:text-royal-900">จัดการหมวดหมู่</button>
+        <button type="button" data-admin-tab="orders" class="admin-tab-btn shrink-0 px-4 py-2 text-sm font-medium rounded-t-xl border-b-2 border-transparent text-slate-500 hover:text-royal-900">รายการสั่งซื้อ (คีย์ขนส่ง)</button>
+        <button type="button" data-admin-tab="tracking" class="admin-tab-btn shrink-0 px-4 py-2 text-sm font-medium rounded-t-xl border-b-2 border-transparent text-slate-500 hover:text-royal-900">สถานะพัสดุ</button>
+      </div>
+
+      <!-- Admin Body -->
+      <div class="flex-1 overflow-y-auto p-6 space-y-6 bg-white">
+        <!-- Tab 1: Products & Image Upload -->
+        <div id="admin-panel-products" class="space-y-6">
+          <form id="admin-add-product-form" class="p-4 rounded-2xl bg-ivory border border-gold-400/35 space-y-3">
+            <div class="text-sm font-bold text-royal-900">+ เพิ่มสินค้าใหม่</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+              <input id="adm-prod-name" type="text" required placeholder="ชื่อสินค้า เช่น เหรียญที่ระลึก รุ่นพิเศษ" class="px-3 py-2 rounded-xl border border-slate-300 bg-white sm:col-span-2" />
+              <select id="adm-prod-backing" class="px-3 py-2 rounded-xl border border-slate-300 bg-white">
+                <option value="แบบหมุด">แบบหมุด</option>
+                <option value="แบบเข็มกลัด">แบบเข็มกลัด</option>
+                <option value="แบบแม่เหล็ก">แบบแม่เหล็ก</option>
+              </select>
+              <input id="adm-prod-price" type="number" min="1" required placeholder="ราคา (บาท)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-sm items-center">
+              <select id="adm-prod-cat" class="px-3 py-2 rounded-xl border border-slate-300 bg-white" title="หมวดหมู่สินค้า">
+                <!-- Populated dynamically from Admin Categories -->
+              </select>
+              <input id="adm-prod-badge" type="text" placeholder="ป้ายกำกับ เช่น ใหม่, ขายดี" value="ใหม่" class="px-3 py-2 rounded-xl border border-slate-300 bg-white" />
+              <input id="adm-prod-desc" type="text" placeholder="คำอธิบายสั้นๆ ของสินค้า..." class="px-3 py-2 rounded-xl border border-slate-300 bg-white" />
+              <label class="px-3 py-2 rounded-xl border border-dashed border-gold-500 bg-white text-xs text-royal-900 font-medium cursor-pointer text-center hover:bg-gold-100/40 truncate">
+                <span id="adm-prod-img-label">เลือกรูปสินค้า (ไม่บังคับ)</span>
+                <input id="adm-prod-img" type="file" accept="image/*" class="hidden" />
+              </label>
+            </div>
+            <div class="flex justify-end">
+              <button type="submit" class="px-5 py-2 rounded-xl gold-shimmer-bg text-royal-950 text-sm font-bold hover:brightness-105 transition">เพิ่มสินค้า</button>
+            </div>
+          </form>
+
+          <div id="admin-products-list" class="space-y-2.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Tab 2: Manage Categories -->
+        <div id="admin-panel-categories" class="hidden space-y-6">
+          <form id="admin-add-cat-form" class="p-4 rounded-2xl bg-ivory border border-gold-400/35 space-y-3">
+            <div class="text-sm font-bold text-royal-900">+ เพิ่มหมวดหมู่เหรียญที่ระลึกใหม่</div>
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-sm items-center">
+              <input id="adm-cat-name" type="text" required placeholder="ชื่อหมวดหมู่ เช่น เหรียญทองแดง, ชุดกล่องของขวัญ" class="px-3 py-2 rounded-xl border border-slate-300 bg-white sm:col-span-2" />
+              <div class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-xl border border-slate-300">
+                <span class="text-xs text-slate-600">สีประจำหมวด:</span>
+                <input id="adm-cat-color" type="color" value="#C59632" class="w-8 h-7 rounded cursor-pointer border-0 bg-transparent" />
+              </div>
+              <button type="submit" class="px-4 py-2 rounded-xl gold-shimmer-bg text-royal-950 font-bold hover:brightness-105 transition">เพิ่มหมวดหมู่</button>
+            </div>
+          </form>
+
+          <div id="admin-categories-list" class="space-y-2.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Tab 3: Orders for Shipping Key-in -->
+        <div id="admin-panel-orders" class="hidden space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p class="text-xs text-slate-500">รวมรายการสั่งซื้อจากลูกค้า พร้อมปุ่มคัดลอกชื่อ-ที่อยู่-รายการสินค้าเพื่อนำไปคีย์เข้าระบบขนส่งได้ทันที</p>
+            <span id="admin-orders-count" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-royal-900 text-gold-200">0 รายการ</span>
+          </div>
+          <div id="admin-orders-list" class="space-y-4">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Tab 3: Tracking -->
+        <div id="admin-panel-tracking" class="hidden space-y-4">
+          <p class="text-xs text-slate-500">แก้ไขอัปเดตสถานะหรือเพิ่มความคืบหน้าของพัสดุแต่ละรายการได้ทันที</p>
+          <div id="admin-tracking-list" class="space-y-4">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] hidden px-5 py-3 rounded-full bg-royal-900 text-gold-200 border border-gold-400/50 shadow-xl text-sm font-medium items-center gap-2">
+    <span id="toast-message"></span>
+  </div>
+
+  <script>
+    const DEFAULT_CATEGORIES = [
+      { id: 'all', name: 'ทั้งหมด', short: 'ทั้งหมด', ribbonColor: '#C59632', accent: '#E7CB80' },
+      { id: 'gold', name: 'เหรียญทอง', short: 'เหรียญทอง', ribbonColor: '#D4AF37', accent: '#FFF1B8', stripe: '#8C6209' },
+      { id: 'blue', name: 'เหรียญน้ำเงิน', short: 'น้ำเงิน', ribbonColor: '#1E40AF', accent: '#93C5FD', stripe: '#172554' },
+      { id: 'purple', name: 'เหรียญม่วง', short: 'เหรียญม่วง', ribbonColor: '#6B21A8', accent: '#D8B4FE', stripe: '#3B0764' },
+      { id: 'sky', name: 'เหรียญฟ้า', short: 'เหรียญฟ้า', ribbonColor: '#0284C7', accent: '#BAE6FD', stripe: '#0C4A6E' },
+      { id: 'silver', name: 'เหรียญเงินเกียรติยศ', short: 'เหรียญเงิน', ribbonColor: '#64748B', accent: '#E2E8F0', stripe: '#334155' }
+    ];
+
+    let CATEGORIES = JSON.parse(JSON.stringify(DEFAULT_CATEGORIES));
+
+    const STORAGE_KEY = 'baan_khrueangmai_demo_v1';
+
+    const DEFAULT_PRODUCTS = [
+      { id: 'g1', category: 'gold', name: 'เหรียญทอง รุ่นทรงกลมคลาสสิก', price: 450, popular: 98, badge: 'ขายดี', desc: 'เหรียญทองชุบไมครอนเงางาม พร้อมแพรแถบสีทองขอบขลิบ เหมาะสำหรับประดับชุดปกติขาวและชุดพิธีการ' },
+      { id: 'g2', category: 'gold', name: 'เหรียญทอง รุ่นช่อชัยพฤกษ์ล้อมกรอบ', price: 590, popular: 95, badge: 'พรีเมียม', desc: 'ลวดลายช่อชัยพฤกษ์แกะสลักนูนต่ำละเอียด คมชัดทุกมิติ มาพร้อมกล่องกำมะหยี่สีกรมท่า' },
+      { id: 'g3', category: 'gold', name: 'เหรียญทอง รุ่นแฉก 8 ทิศเกียรติยศ', price: 650, popular: 92, badge: 'แนะนำ', desc: 'ดีไซน์แฉกทรงเกียรติยศชุบทองคำแท้ 24K ความเงางามทนทาน ไม่ลอกไม่ดำ' },
+
+      { id: 'b1', category: 'blue', name: 'เหรียญน้ำเงิน รุ่นมาตรฐานราชการ', price: 420, popular: 90, badge: 'มาตรฐาน', desc: 'แพรแถบสีน้ำเงินเข้มถักทอแน่นพิเศษ จับคู่อะไหล่โลหะทองเหลืองชุบเงา' },
+      { id: 'b2', category: 'blue', name: 'เหรียญน้ำเงิน รุ่นขอบเกลียวเชือก', price: 540, popular: 88, badge: 'ยอดนิยม', desc: 'ตัวเรือนขอบเกลียวเชือกประณีต เพิ่มความโดดเด่นบนปกเสื้อชุดข้าราชการ' },
+      { id: 'b3', category: 'blue', name: 'เหรียญน้ำเงิน รุ่นลงยาครามพิเศษ', price: 690, popular: 93, badge: 'พรีเมียม', desc: 'งานลงยาสีน้ำเงินครามเผาอุณหภูมิสูง สีสดใสเงางามตลอดอายุการใช้งาน' },
+
+      { id: 'p1', category: 'purple', name: 'เหรียญม่วง รุ่นที่ระลึกวาระพิเศษ', price: 480, popular: 91, badge: 'แนะนำ', desc: 'แพรแถบสีม่วงสุภาพทรงคุณค่า ตัดกับตัวเรือนสีทองขัดเงาอย่างลงตัว' },
+      { id: 'p2', category: 'purple', name: 'เหรียญม่วง รุ่นกรอบดอกบัวคู่', price: 580, popular: 86, badge: 'งานฝีมือ', desc: 'ขอบเหรียญลายกลีบบัวประดับรอบทิศ สะท้อนเอกลักษณ์ไทยอันสง่างาม' },
+      { id: 'p3', category: 'purple', name: 'เหรียญม่วง รุ่นลงยาสุพรรณิการ์', price: 720, popular: 94, badge: 'พรีเมียม', desc: 'รุ่นพิเศษลงยาสีม่วง-ทอง เคลือบกันรอยระดับจิวเวลรี' },
+
+      { id: 's1', category: 'sky', name: 'เหรียญฟ้า รุ่นทรงกลมเรียบหรู', price: 420, popular: 85, badge: 'มาตรฐาน', desc: 'แพรแถบสีฟ้าสดใสได้สัดส่วนมาตรฐานราชการ น้ำหนักเบา ไม่ถ่วงเนื้อผ้า' },
+      { id: 's2', category: 'sky', name: 'เหรียญฟ้า รุ่นแพรแถบคู่ขลิบทอง', price: 520, popular: 89, badge: 'ขายดี', desc: 'เพิ่มความโดดเด่นด้วยริบบิ้นขลิบดิ้นทอง พร้อมเข็มกลัดนิรภัยด้านหลัง' },
+      { id: 's3', category: 'sky', name: 'เหรียญฟ้า รุ่นลิมิเต็ดประดับคริสตัล', price: 680, popular: 87, badge: 'ลิมิเต็ด', desc: 'ประดับขอบด้วยคริสตัลเจียระไนละเอียด สวยงามในงานพิธีกลางคืนและกลางวัน' },
+
+      { id: 'v1', category: 'silver', name: 'เหรียญเงินเกียรติยศ รุ่นซาตินด้าน', price: 440, popular: 84, badge: 'ใหม่', desc: 'ผิวสัมผัสเงินซาตินขัดด้าน เรียบขรึม ดูภูมิฐาน เหมาะกับชุดสีกากีและชุดขาว' },
+      { id: 'v2', category: 'silver', name: 'เหรียญเงินเกียรติยศ รุ่นชุบโรเดียมเงา', price: 560, popular: 88, badge: 'แนะนำ', desc: 'ชุบโรเดียมแท้ให้ความเงางามแบบเครื่องประดับชั้นสูง ป้องกันการหมอง' },
+      { id: 'v3', category: 'silver', name: 'เหรียญเงินเกียรติยศ รุ่นทูโทนเงิน-ทอง', price: 750, popular: 96, badge: 'พรีเมียม', desc: 'ผสานความหรูหราของตัวเรือนเงินแท้และลวดลายชุบทองคำ 24K อย่างลงตัว' }
+    ];
+
+    const INITIAL_REVIEWS = [
+      { id: 1, name: 'คุณศิริพร ร. (ข้าราชการครู)', rating: 5, text: 'งานเหรียญทองช่อชัยพฤกษ์สวยมากค่ะ แพรแถบเย็บเรียบร้อยมาก ใส่กับชุดปกติขาวแล้วดูสง่ามากค่ะ', date: '10 ธ.ค. 2569' },
+      { id: 2, name: 'พ.ต.ท. อนุชา ก.', rating: 5, text: 'สั่งเหรียญน้ำเงินแบบแม่เหล็กไป ใช้งานสะดวกมาก ไม่ทำให้เสื้อเป็นรู แม่เหล็กดูดแน่นไม่หลุดง่าย', date: '8 ธ.ค. 2569' },
+      { id: 3, name: 'คุณนฤมล ส. (สาธารณสุข)', rating: 5, text: 'แพ็คกล่องกำมะหยี่มาอย่างดี จัดส่งไวมาก ได้รับของตรงตามรูปเลยครับ แนะนำร้านนี้ครับ', date: '5 ธ.ค. 2569' }
+    ];
+
+    const TRACKING_DB = {
+      'TH1001': {
+        code: 'TH1001',
+        customer: 'คุณกิตติศักดิ์ ม.',
+        status: 'กำลังนำจ่ายพัสดุ',
+        carrier: 'ไปรษณีย์ไทย EMS',
+        steps: [
+          { title: 'รับคำสั่งซื้อและตรวจสอบความเรียบร้อยของเหรียญ', time: '10 ธ.ค. 2569 • 10:15 น.', done: true },
+          { title: 'บรรจุกล่องกำมะหยี่และส่งมอบให้ขนส่ง', time: '10 ธ.ค. 2569 • 16:40 น.', done: true },
+          { title: 'พัสดุถึงศูนย์คัดแยกปลายทาง (กรุงเทพฯ)', time: '11 ธ.ค. 2569 • 08:20 น.', done: true },
+          { title: 'เจ้าหน้าที่กำลังนำจ่ายถึงผู้รับ', time: '12 ธ.ค. 2569 • 09:05 น.', done: true }
+        ]
+      },
+      'TH1002': {
+        code: 'TH1002',
+        customer: 'คุณวิภาดา จ.',
+        status: 'จัดส่งสำเร็จแล้ว',
+        carrier: 'Flash Express',
+        steps: [
+          { title: 'รับคำสั่งซื้อและตรวจสอบสินค้า', time: '8 ธ.ค. 2569 • 11:00 น.', done: true },
+          { title: 'จัดส่งออกจากร้านบ้านเครื่องหมายข้าราชการ', time: '8 ธ.ค. 2569 • 15:30 น.', done: true },
+          { title: 'ถึงสาขาปลายทาง จ.เชียงใหม่', time: '9 ธ.ค. 2569 • 07:45 น.', done: true },
+          { title: 'จัดส่งสำเร็จ (ผู้รับเซ็นรับเรียบร้อย)', time: '9 ธ.ค. 2569 • 13:20 น.', done: true }
+        ]
+      }
+    };
+
+    const ADMIN_PIN = '123456';
+
+    const DEFAULT_ORDERS = [
+      {
+        orderCode: 'TH1001',
+        createdAt: '10 ธ.ค. 2569 • 10:15 น.',
+        customerName: 'คุณกิตติศักดิ์ มั่นคง',
+        phone: '089-451-2233',
+        address: '88/12 ถนนพหลโยธิน แขวงสามเสนใน เขตพญาไท กรุงเทพมหานคร 10400',
+        paymentMethod: 'โอนเงิน / พร้อมเพย์ QR',
+        items: [
+          { name: 'เหรียญทอง รุ่นช่อชัยพฤกษ์ล้อมกรอบ', backing: 'ขาแม่เหล็กถนอมเนื้อผ้า', qty: 1, price: 590 }
+        ],
+        shipping: 50,
+        total: 640
+      },
+      {
+        orderCode: 'TH1002',
+        createdAt: '8 ธ.ค. 2569 • 11:00 น.',
+        customerName: 'คุณวิภาดา จันทร์เพ็ญ',
+        phone: '081-772-9084',
+        address: '129 หมู่ 4 ตำบลสุเทพ อำเภอเมืองเชียงใหม่ จังหวัดเชียงใหม่ 50200',
+        paymentMethod: 'เก็บเงินปลายทาง (COD)',
+        items: [
+          { name: 'เหรียญน้ำเงิน รุ่นมาตรฐานราชการ', backing: 'ขาเข็มกลัดมาตรฐาน', qty: 2, price: 420 },
+          { name: 'เหรียญเงินเกียรติยศ รุ่นทูโทนเงิน-ทอง', backing: 'ขาหมุดคู่พร้อมแป้นล็อก', qty: 1, price: 750 }
+        ],
+        shipping: 0,
+        total: 1590
+      }
+    ];
+
+    const DEFAULT_TRACKING_DB = JSON.parse(JSON.stringify(TRACKING_DB));
+
+    let PRODUCTS = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+    let ORDERS = JSON.parse(JSON.stringify(DEFAULT_ORDERS));
+
+    const state = {
+      activeCategory: 'all',
+      searchQuery: '',
+      sortBy: 'default',
+      cart: [],
+      reviews: [...INITIAL_REVIEWS],
+      customImages: {},
+      activeTrackingCode: 'TH1001',
+      activeAdminTab: 'products',
+      isAdminAuthenticated: false
+    };
+
+    function saveDemoData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          categories: CATEGORIES,
+          products: PRODUCTS,
+          orders: ORDERS,
+          tracking: TRACKING_DB,
+          reviews: state.reviews,
+          customImages: state.customImages
+        }));
+      } catch (e) {}
+    }
+
+    function loadDemoData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed.categories) && parsed.categories.length > 0) CATEGORIES = parsed.categories;
+        if (Array.isArray(parsed.products) && parsed.products.length > 0) PRODUCTS = parsed.products;
+        if (Array.isArray(parsed.orders)) ORDERS = parsed.orders;
+        if (parsed.tracking && typeof parsed.tracking === 'object') {
+          Object.keys(TRACKING_DB).forEach(k => delete TRACKING_DB[k]);
+          Object.assign(TRACKING_DB, parsed.tracking);
+        }
+        if (Array.isArray(parsed.reviews)) state.reviews = parsed.reviews;
+        if (parsed.customImages && typeof parsed.customImages === 'object') state.customImages = parsed.customImages;
+      } catch (e) {}
+    }
+
+    function formatTHB(amount) {
+      return '฿' + Number(amount).toLocaleString('th-TH');
+    }
+
+    function getCategoryMeta(catId) {
+      return CATEGORIES.find(c => c.id === catId) || CATEGORIES[0];
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    function renderMedalVisual(product, sizeClass = 'w-32 h-32') {
+      if (state.customImages[product.id]) {
+        return `<img src="${state.customImages[product.id]}" alt="${product.name}" class="w-full h-full object-cover" />`;
+      }
+      const cat = getCategoryMeta(product.category);
+      const isSilver = product.category === 'silver';
+      const metalLight = isSilver ? '#F8FAFC' : '#FFF1B8';
+      const metalMid = isSilver ? '#CBD5E1' : '#D8B152';
+      const metalDark = isSilver ? '#475569' : '#926711';
+      const variantNum = product.id.slice(1);
+
+      let medalShape = '';
+      if (variantNum === '3') {
+        medalShape = `
+          <polygon points="60,52 67,64 81,62 76,75 88,83 75,90 79,103 66,99 60,111 54,99 41,103 45,90 32,83 44,75 39,62 53,64" fill="url(#metalGrad-${product.id})" stroke="${metalDark}" stroke-width="1.5"/>
+          <circle cx="60" cy="81" r="14" fill="url(#innerGrad-${product.id})" stroke="${metalDark}" stroke-width="1.2"/>
+        `;
+      } else if (variantNum === '2') {
+        medalShape = `
+          <circle cx="60" cy="82" r="24" fill="url(#metalGrad-${product.id})" stroke="${metalDark}" stroke-width="2" stroke-dasharray="4 2"/>
+          <circle cx="60" cy="82" r="18" fill="url(#innerGrad-${product.id})" stroke="${metalDark}" stroke-width="1.2"/>
+        `;
+      } else {
+        medalShape = `
+          <circle cx="60" cy="82" r="23" fill="url(#metalGrad-${product.id})" stroke="${metalDark}" stroke-width="2"/>
+          <circle cx="60" cy="82" r="17" fill="url(#innerGrad-${product.id})" stroke="${metalDark}" stroke-width="1.2"/>
+        `;
+      }
+
+      return `
+        <svg class="${sizeClass} drop-shadow-md" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="metalGrad-${product.id}" x1="25" y1="55" x2="95" y2="110" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="${metalLight}"/>
+              <stop offset="50%" stop-color="${metalMid}"/>
+              <stop offset="100%" stop-color="${metalDark}"/>
+            </linearGradient>
+            <linearGradient id="innerGrad-${product.id}" x1="40" y1="65" x2="80" y2="100" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="${metalMid}"/>
+              <stop offset="100%" stop-color="${metalLight}"/>
+            </linearGradient>
+          </defs>
+          <rect x="40" y="10" width="40" height="44" rx="2" fill="${cat.ribbonColor}" />
+          <rect x="45" y="10" width="4" height="44" fill="${cat.accent}" opacity="0.8"/>
+          <rect x="71" y="10" width="4" height="44" fill="${cat.accent}" opacity="0.8"/>
+          <rect x="37" y="8" width="46" height="5" rx="2" fill="url(#metalGrad-${product.id})" stroke="${metalDark}" stroke-width="0.8"/>
+          <circle cx="60" cy="56" r="4.5" stroke="${metalDark}" stroke-width="2" fill="none"/>
+          ${medalShape}
+          <path d="M60 72L62.8 78.2L69.5 79L64.5 83.6L65.8 90.2L60 86.9L54.2 90.2L55.5 83.6L50.5 79L57.2 78.2L60 72Z" fill="${metalDark}" opacity="0.75"/>
+        </svg>
+      `;
+    }
+
+    function renderHeroShortcuts() {
+      const container = document.getElementById('hero-category-shortcuts');
+      const cats = CATEGORIES.filter(c => c.id !== 'all');
+      const sumEl = document.getElementById('hero-cat-summary');
+      if (sumEl) sumEl.textContent = `${cats.length} ประเภท • ${PRODUCTS.length} รายการ`;
+      container.innerHTML = cats.map(c => `
+        <button type="button" data-cat-jump="${c.id}" class="group flex flex-col items-center p-2 rounded-xl bg-royal-900/80 hover:bg-royal-800 border border-gold-500/20 hover:border-gold-400 transition">
+          <span class="w-7 h-7 rounded-full border border-white/25 mb-1.5 shadow" style="background:${c.ribbonColor}"></span>
+          <span class="text-[11px] text-slate-200 group-hover:text-gold-300 leading-tight">${c.short}</span>
+        </button>
+      `).join('');
+
+      container.querySelectorAll('[data-cat-jump]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeCategory = btn.getAttribute('data-cat-jump');
+          renderCategoryTabs();
+          renderProducts();
+          document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    }
+
+    function renderCategoryTabs() {
+      const container = document.getElementById('category-tabs');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = state.activeCategory === cat.id;
+        const count = cat.id === 'all'
+          ? PRODUCTS.length
+          : PRODUCTS.filter(p => p.category === cat.id).length;
+
+        return `
+          <button type="button" data-cat="${cat.id}" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition border ${
+            isActive
+              ? 'bg-royal-900 text-gold-200 border-gold-400 shadow-sm'
+              : 'bg-white text-slate-700 border-slate-200 hover:border-gold-400/60 hover:text-royal-900'
+          }">
+            ${cat.id !== 'all' ? `<span class="w-2.5 h-2.5 rounded-full" style="background:${cat.ribbonColor}"></span>` : ''}
+            <span>${cat.name}</span>
+            <span class="text-xs px-1.5 py-0.5 rounded-full ${isActive ? 'bg-gold-500/20 text-gold-300' : 'bg-slate-100 text-slate-500'}">${count}</span>
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('[data-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeCategory = btn.getAttribute('data-cat');
+          renderCategoryTabs();
+          renderProducts();
+        });
+      });
+    }
+
+    function getFilteredProducts() {
+      let list = PRODUCTS.filter(p => {
+        const matchCat = state.activeCategory === 'all' || p.category === state.activeCategory;
+        const q = state.searchQuery.trim().toLowerCase();
+        const catName = getCategoryMeta(p.category).name.toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || catName.includes(q);
+        return matchCat && matchSearch;
+      });
+
+      if (state.sortBy === 'price-asc') list.sort((a, b) => a.price - b.price);
+      else if (state.sortBy === 'price-desc') list.sort((a, b) => b.price - a.price);
+      else if (state.sortBy === 'popular') list.sort((a, b) => b.popular - a.popular);
+
+      return list;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('product-grid');
+      const empty = document.getElementById('empty-state');
+      const countLabel = document.getElementById('product-count-label');
+      const list = getFilteredProducts();
+
+      countLabel.textContent = `แสดงสินค้า ${list.length} รายการ`;
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = list.map(p => {
+        const cat = getCategoryMeta(p.category);
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col card-hover">
+            <div class="relative h-52 bg-gradient-to-b from-ivory to-slate-100 flex items-center justify-center overflow-hidden cursor-pointer" data-view-id="${p.id}">
+              ${renderMedalVisual(p, 'w-36 h-36')}
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-royal-900/90 text-gold-300 border border-gold-400/30">${p.badge}</span>
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-medium bg-white/90 text-slate-700 border border-slate-200 inline-flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full" style="background:${cat.ribbonColor}"></span>
+                ${cat.name}
+              </span>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-bold text-royal-900 text-base leading-snug cursor-pointer hover:text-gold-600 transition" data-view-id="${p.id}">${p.name}</h3>
+              <p class="text-xs text-slate-500 mt-1.5 line-clamp-2 flex-1">${p.desc}</p>
+
+              <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-xs text-slate-400">ราคา</div>
+                  <div class="text-lg font-bold text-royal-900">${formatTHB(p.price)}</div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" data-view-id="${p.id}" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-medium text-slate-700 hover:bg-slate-50 transition">
+                    รายละเอียด
+                  </button>
+                  <button type="button" data-quick-add="${p.id}" class="px-3.5 py-2 rounded-xl gold-shimmer-bg text-royal-950 text-xs font-bold hover:brightness-105 transition shadow-sm">
+                    + ใส่ตะกร้า
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-view-id]').forEach(el => {
+        el.addEventListener('click', () => openProductModal(el.getAttribute('data-view-id')));
+      });
+
+      grid.querySelectorAll('[data-quick-add]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pid = btn.getAttribute('data-quick-add');
+          const prod = PRODUCTS.find(x => x.id === pid);
+          addToCart(pid, (prod && prod.backing) || 'แบบเข็มกลัด', 1);
+        });
+      });
+    }
+
+    function addToCart(productId, backing, qty) {
+      const existing = state.cart.find(item => item.productId === productId && item.backing === backing);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        state.cart.push({ productId, backing, qty });
+      }
+      renderCart();
+      const prod = PRODUCTS.find(p => p.id === productId);
+      showToast(`เพิ่ม "${prod.name}" ลงตะกร้าแล้ว`);
+    }
+
+    function updateCartQty(index, delta) {
+      if (!state.cart[index]) return;
+      state.cart[index].qty += delta;
+      if (state.cart[index].qty <= 0) {
+        state.cart.splice(index, 1);
+      }
+      renderCart();
+    }
+
+    function removeCartItem(index) {
+      state.cart.splice(index, 1);
+      renderCart();
+    }
+
+    function calculateTotals() {
+      const subtotal = state.cart.reduce((sum, item) => {
+        const prod = PRODUCTS.find(p => p.id === item.productId);
+        return sum + (prod ? prod.price * item.qty : 0);
+      }, 0);
+      const shipping = subtotal === 0 ? 0 : (subtotal >= 1500 ? 0 : 50);
+      const total = subtotal + shipping;
+      return { subtotal, shipping, total };
+    }
+
+    function renderCart() {
+      const totalQty = state.cart.reduce((sum, i) => sum + i.qty, 0);
+      document.getElementById('cart-badge').textContent = totalQty;
+      document.getElementById('cart-drawer-subtitle').textContent = `${totalQty} รายการในตะกร้า`;
+
+      const container = document.getElementById('cart-items-container');
+      const checkoutBtn = document.getElementById('checkout-btn');
+
+      if (state.cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-14 text-slate-400">
+            <div class="text-4xl mb-3">🛍️</div>
+            <p class="text-sm font-medium text-slate-600">ยังไม่มีสินค้าในตะกร้า</p>
+            <p class="text-xs mt-1">เลือกเหรียญที่ระลึกที่ต้องการเพื่อเริ่มทดสอบการสั่งซื้อ</p>
+          </div>
+        `;
+        checkoutBtn.disabled = true;
+      } else {
+        checkoutBtn.disabled = false;
+        container.innerHTML = state.cart.map((item, idx) => {
+          const prod = PRODUCTS.find(p => p.id === item.productId);
+          return `
+            <div class="flex gap-3.5 p-3 rounded-2xl border border-slate-200 bg-ivory/60">
+              <div class="w-16 h-16 rounded-xl bg-white border border-slate-200 flex items-center justify-center shrink-0 overflow-hidden">
+                ${renderMedalVisual(prod, 'w-12 h-12')}
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex justify-between items-start gap-2">
+                  <h4 class="text-sm font-semibold text-royal-900 truncate">${prod.name}</h4>
+                  <button type="button" data-remove-idx="${idx}" class="text-xs text-slate-400 hover:text-rose-600">ลบ</button>
+                </div>
+                <div class="text-[11px] text-slate-500 mt-0.5">${item.backing}</div>
+                <div class="flex items-center justify-between mt-2">
+                  <span class="text-sm font-bold text-gold-600">${formatTHB(prod.price * item.qty)}</span>
+                  <div class="inline-flex items-center rounded-lg border border-slate-300 bg-white">
+                    <button type="button" data-qty-idx="${idx}" data-delta="-1" class="px-2.5 py-0.5 text-sm font-bold text-slate-600 hover:bg-slate-100">−</button>
+                    <span class="px-2.5 text-xs font-semibold">${item.qty}</span>
+                    <button type="button" data-qty-idx="${idx}" data-delta="1" class="px-2.5 py-0.5 text-sm font-bold text-slate-600 hover:bg-slate-100">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        container.querySelectorAll('[data-qty-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            updateCartQty(Number(btn.getAttribute('data-qty-idx')), Number(btn.getAttribute('data-delta')));
+          });
+        });
+        container.querySelectorAll('[data-remove-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            removeCartItem(Number(btn.getAttribute('data-remove-idx')));
+          });
+        });
+      }
+
+      const { subtotal, shipping, total } = calculateTotals();
+      document.getElementById('summary-subtotal').textContent = formatTHB(subtotal);
+      document.getElementById('summary-shipping').textContent = shipping === 0 && subtotal > 0 ? 'ฟรี' : formatTHB(shipping);
+      document.getElementById('summary-total').textContent = formatTHB(total);
+      document.getElementById('checkout-total-display').textContent = formatTHB(total);
+    }
+
+    function openProductModal(productId) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      const cat = getCategoryMeta(prod.category);
+
+      const modal = document.getElementById('product-modal');
+      const body = document.getElementById('product-modal-body');
+
+      body.innerHTML = `
+        <div class="bg-gradient-to-b from-ivory to-slate-100 flex items-center justify-center p-8 min-h-[260px]">
+          ${renderMedalVisual(prod, 'w-48 h-48')}
+        </div>
+        <div class="p-6 sm:p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-royal-900 text-gold-300">
+              <span class="w-2 h-2 rounded-full" style="background:${cat.ribbonColor}"></span>
+              ${cat.name}
+            </span>
+            <h3 class="text-xl font-bold text-royal-900">${prod.name}</h3>
+            <div class="text-2xl font-bold text-gold-600">${formatTHB(prod.price)}</div>
+            <p class="text-sm text-slate-600 leading-relaxed">${prod.desc}</p>
+
+            <div class="pt-2">
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">เลือกรูปแบบขาด้านหลัง</label>
+              <select id="modal-backing-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400">
+                <option value="แบบหมุด" ${prod.backing === 'แบบหมุด' ? 'selected' : ''}>แบบหมุด</option>
+                <option value="แบบเข็มกลัด" ${!prod.backing || prod.backing === 'แบบเข็มกลัด' ? 'selected' : ''}>แบบเข็มกลัด</option>
+                <option value="แบบแม่เหล็ก" ${prod.backing === 'แบบแม่เหล็ก' ? 'selected' : ''}>แบบแม่เหล็ก</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 pt-2">
+            <input id="modal-qty-input" type="number" min="1" max="99" value="1" class="w-20 px-3 py-2.5 rounded-xl border border-slate-300 text-center text-sm font-semibold" />
+            <button id="modal-add-btn" type="button" class="flex-1 py-3 rounded-xl gold-shimmer-bg text-royal-950 font-bold text-sm hover:brightness-105 transition shadow">
+              เพิ่มลงตะกร้า
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('modal-add-btn').addEventListener('click', () => {
+        const backing = document.getElementById('modal-backing-select').value;
+        const qty = Math.max(1, parseInt(document.getElementById('modal-qty-input').value || '1', 10));
+        addToCart(prod.id, backing, qty);
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function renderReviews() {
+      const grid = document.getElementById('reviews-grid');
+      grid.innerHTML = state.reviews.map(r => {
+        const stars = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+        return `
+          <div class="rounded-2xl bg-royal-800/70 border border-gold-400/25 p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="text-gold-400 text-sm tracking-widest mb-2">${stars}</div>
+              <p class="text-sm text-slate-200 leading-relaxed">"${r.text}"</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-royal-700 text-xs">
+              <span class="font-semibold text-gold-200">${r.name}</span>
+              <span class="text-slate-400">${r.date}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderTracking(code) {
+      const box = document.getElementById('tracking-result');
+      const cleanCode = (code || '').trim().toUpperCase();
+      const record = TRACKING_DB[cleanCode];
+
+      if (!record) {
+        box.innerHTML = `
+          <div class="text-center py-6">
+            <div class="text-2xl mb-1">📦</div>
+            <div class="font-semibold text-royal-900">ไม่พบเลขพัสดุ "${cleanCode || '-'}"</div>
+            <p class="text-xs text-slate-500 mt-1">ลองทดสอบด้วยรหัส <strong>TH1001</strong> หรือ <strong>TH1002</strong> หรือสั่งซื้อสินค้าในตะกร้าเพื่อสร้างรหัสใหม่</p>
+          </div>
+        `;
+        return;
+      }
+
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
+          <div>
+            <div class="text-xs text-slate-500">เลขพัสดุ: <strong class="text-royal-900">${record.code}</strong> • ${record.carrier}</div>
+            <div class="text-sm font-bold text-royal-900 mt-0.5">ผู้รับ: ${record.customer}</div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200">${record.status}</span>
+        </div>
+        <ol class="space-y-3">
+          ${record.steps.map((s, idx) => `
+            <li class="flex items-start gap-3">
+              <span class="mt-1 w-2.5 h-2.5 rounded-full shrink-0 ${idx === record.steps.length - 1 ? 'bg-gold-500 ring-4 ring-gold-200' : 'bg-emerald-500'}"></span>
+              <div>
+                <div class="text-sm font-medium text-royal-900">${s.title}</div>
+                <div class="text-xs text-slate-500">${s.time}</div>
+              </div>
+            </li>
+          `).join('')}
+        </ol>
+      `;
+    }
+
+    function populateUploadSelect() {
+      const prodSelect = document.getElementById('upload-product-select');
+      if (prodSelect) {
+        prodSelect.innerHTML = PRODUCTS.map(p => `<option value="${p.id}">${p.name}</option>`).join('');
+      }
+    }
+
+    function populateAdminCategorySelect() {
+      const catSelect = document.getElementById('adm-prod-cat');
+      if (!catSelect) return;
+      const cats = CATEGORIES.filter(c => c.id !== 'all');
+      catSelect.innerHTML = cats.map(c => `<option value="${c.id}">${c.name}</option>`).join('');
+    }
+
+    function renderAdminCategories() {
+      const box = document.getElementById('admin-categories-list');
+      const cats = CATEGORIES.filter(c => c.id !== 'all');
+      if (cats.length === 0) {
+        box.innerHTML = '<div class="text-sm text-slate-400 text-center py-6">ยังไม่มีหมวดหมู่สินค้า</div>';
+        return;
+      }
+      box.innerHTML = cats.map(c => {
+        const count = PRODUCTS.filter(p => p.category === c.id).length;
+        return `
+          <div class="p-3.5 rounded-2xl border border-slate-200 bg-ivory/40 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3 flex-1 min-w-[200px]">
+              <input type="color" data-adm-cat-color="${c.id}" value="${c.ribbonColor}" class="w-9 h-8 rounded cursor-pointer border border-slate-200 bg-white" />
+              <input type="text" data-adm-cat-name="${c.id}" value="${c.name}" class="flex-1 px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-royal-900" />
+              <span class="text-xs text-slate-500 shrink-0">${count} สินค้า</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" data-adm-save-cat="${c.id}" class="px-3 py-1.5 rounded-lg bg-royal-900 text-gold-200 text-xs font-semibold hover:bg-royal-800">บันทึก</button>
+              <button type="button" data-adm-del-cat="${c.id}" class="px-2.5 py-1.5 rounded-lg border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">ลบ</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      box.querySelectorAll('[data-adm-save-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cid = btn.getAttribute('data-adm-save-cat');
+          const cat = CATEGORIES.find(x => x.id === cid);
+          if (!cat) return;
+          const newName = box.querySelector(`[data-adm-cat-name="${cid}"]`).value.trim();
+          const newColor = box.querySelector(`[data-adm-cat-color="${cid}"]`).value;
+          if (newName) {
+            cat.name = newName;
+            cat.short = newName.length > 10 ? newName.slice(0, 10) : newName;
+          }
+          cat.ribbonColor = newColor;
+          saveDemoData();
+          populateAdminCategorySelect();
+          renderHeroShortcuts();
+          renderCategoryTabs();
+          renderProducts();
+          renderAdminProducts();
+          showToast(`บันทึกหมวดหมู่ "${cat.name}" แล้ว`);
+        });
+      });
+
+      box.querySelectorAll('[data-adm-del-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cid = btn.getAttribute('data-adm-del-cat');
+          CATEGORIES = CATEGORIES.filter(x => x.id !== cid);
+          if (state.activeCategory === cid) state.activeCategory = 'all';
+          saveDemoData();
+          renderAdminCategories();
+          populateAdminCategorySelect();
+          renderHeroShortcuts();
+          renderCategoryTabs();
+          renderProducts();
+          showToast('ลบหมวดหมู่เรียบร้อยแล้ว');
+        });
+      });
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('คัดลอกข้อมูลจัดส่งสำหรับคีย์ขนส่งแล้ว');
+        }).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('คัดลอกข้อมูลจัดส่งสำหรับคีย์ขนส่งแล้ว');
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function renderAdminProducts() {
+      const box = document.getElementById('admin-products-list');
+      box.innerHTML = PRODUCTS.map(p => {
+        const cat = getCategoryMeta(p.category);
+        return `
+          <div class="p-3.5 rounded-2xl border border-slate-200 bg-ivory/40 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div class="min-w-0 flex-1 flex items-center gap-3">
+              <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 flex items-center justify-center shrink-0 overflow-hidden">
+                ${renderMedalVisual(p, 'w-10 h-10')}
+              </div>
+              <div class="min-w-0 flex-1 flex items-center gap-2 flex-wrap">
+                <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:${cat.ribbonColor}"></span>
+                <input type="text" data-adm-edit-name="${p.id}" value="${p.name}" class="font-semibold text-sm text-royal-900 bg-white border border-slate-200 rounded-lg px-2.5 py-1 flex-1 min-w-[180px]" />
+                <span class="text-xs px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">${cat.name}</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap shrink-0">
+              <label class="px-2.5 py-1.5 rounded-lg border border-gold-400/60 bg-white text-royal-900 hover:bg-gold-100/50 text-xs font-semibold cursor-pointer">
+                อัปโหลดรูป
+                <input type="file" accept="image/*" data-adm-upload-prod="${p.id}" class="hidden" />
+              </label>
+              <span class="text-xs text-slate-500">฿</span>
+              <input type="number" min="1" data-adm-edit-price="${p.id}" value="${p.price}" class="w-24 px-2.5 py-1 rounded-lg border border-slate-300 text-sm font-bold text-royal-900 bg-white" />
+              <button type="button" data-adm-save-prod="${p.id}" class="px-3 py-1.5 rounded-lg bg-royal-900 text-gold-200 text-xs font-semibold hover:bg-royal-800">บันทึก</button>
+              <button type="button" data-adm-del-prod="${p.id}" class="px-2.5 py-1.5 rounded-lg border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">ลบ</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      box.querySelectorAll('[data-adm-upload-prod]').forEach(input => {
+        input.addEventListener('change', (e) => {
+          const id = input.getAttribute('data-adm-upload-prod');
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            state.customImages[id] = ev.target.result;
+            saveDemoData();
+            renderAdminProducts();
+            renderProducts();
+            renderCart();
+            showToast('อัปโหลดภาพสินค้าเรียบร้อยแล้ว');
+          };
+          reader.readAsDataURL(file);
+        });
+      });
+
+      box.querySelectorAll('[data-adm-save-prod]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-adm-save-prod');
+          const prod = PRODUCTS.find(x => x.id === id);
+          if (!prod) return;
+          const newName = box.querySelector(`[data-adm-edit-name="${id}"]`).value.trim();
+          const newPrice = Math.max(1, Number(box.querySelector(`[data-adm-edit-price="${id}"]`).value || prod.price));
+          if (newName) prod.name = newName;
+          prod.price = newPrice;
+          saveDemoData();
+          renderProducts();
+          renderCart();
+          populateUploadSelect();
+          showToast(`อัปเดต "${prod.name}" แล้ว`);
+        });
+      });
+
+      box.querySelectorAll('[data-adm-del-prod]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-adm-del-prod');
+          PRODUCTS = PRODUCTS.filter(x => x.id !== id);
+          state.cart = state.cart.filter(c => c.productId !== id);
+          saveDemoData();
+          renderAdminProducts();
+          renderCategoryTabs();
+          renderProducts();
+          renderCart();
+          populateUploadSelect();
+          showToast('ลบสินค้าเรียบร้อยแล้ว');
+        });
+      });
+    }
+
+    function renderAdminOrders() {
+      const box = document.getElementById('admin-orders-list');
+      const countEl = document.getElementById('admin-orders-count');
+      countEl.textContent = `${ORDERS.length} รายการ`;
+
+      if (ORDERS.length === 0) {
+        box.innerHTML = '<div class="text-sm text-slate-400 text-center py-8">ยังไม่มีรายการสั่งซื้อ</div>';
+        return;
+      }
+
+      box.innerHTML = ORDERS.map((ord, idx) => {
+        const trk = TRACKING_DB[ord.orderCode];
+        const statusLabel = trk ? trk.status : 'รับคำสั่งซื้อแล้ว';
+        const itemsText = ord.items.map(it => `- ${it.name} (${it.backing}) x ${it.qty} = ${formatTHB(it.price * it.qty)}`).join('<br/>');
+        return `
+          <div class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-ivory/50 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-200">
+              <div>
+                <span class="font-bold text-royal-900 text-base">คำสั่งซื้อ #${ord.orderCode}</span>
+                <span class="text-xs text-slate-500 ml-2">${ord.createdAt}</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">${statusLabel}</span>
+                <button type="button" data-copy-order="${idx}" class="px-3 py-1.5 rounded-lg bg-royal-900 text-gold-200 text-xs font-semibold hover:bg-royal-800 transition">คัดลอกข้อมูลจัดส่ง</button>
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4 text-sm">
+              <div class="space-y-1 bg-white p-3 rounded-xl border border-slate-200/80">
+                <div class="text-xs font-semibold text-gold-600 uppercase">ข้อมูลผู้รับ (สำหรับคีย์ขนส่ง)</div>
+                <div><span class="text-slate-500">ชื่อผู้รับ:</span> <strong class="text-royal-900">${ord.customerName}</strong></div>
+                <div><span class="text-slate-500">เบอร์โทร:</span> <strong class="text-royal-900">${ord.phone}</strong></div>
+                <div><span class="text-slate-500">ที่อยู่:</span> <span class="text-slate-800">${ord.address}</span></div>
+              </div>
+              <div class="space-y-1.5 bg-white p-3 rounded-xl border border-slate-200/80">
+                <div class="text-xs font-semibold text-gold-600 uppercase">รายการสินค้า &amp; ยอดชำระ</div>
+                <div class="text-xs text-slate-700 leading-relaxed">${itemsText}</div>
+                <div class="pt-1.5 border-t border-slate-100 flex items-center justify-between text-xs">
+                  <span class="text-slate-500">${ord.paymentMethod}</span>
+                  <strong class="text-sm text-royal-900">ยอดสุทธิ ${formatTHB(ord.total)}</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      box.querySelectorAll('[data-copy-order]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const ord = ORDERS[Number(btn.getAttribute('data-copy-order'))];
+          if (!ord) return;
+          const itemsLine = ord.items.map(it => `${it.name} (${it.backing}) x${it.qty}`).join(', ');
+          const text = `คำสั่งซื้อ: ${ord.orderCode}
+ผู้รับ: ${ord.customerName}
+โทร: ${ord.phone}
+ที่อยู่: ${ord.address}
+สินค้า: ${itemsLine}
+ยอดชำระ: ${formatTHB(ord.total)} (${ord.paymentMethod})`;
+          copyTextToClipboard(text);
+        });
+      });
+    }
+
+    function renderAdminTracking() {
+      const box = document.getElementById('admin-tracking-list');
+      const keys = Object.keys(TRACKING_DB);
+      box.innerHTML = keys.map(code => {
+        const rec = TRACKING_DB[code];
+        return `
+          <div class="p-4 rounded-2xl border border-slate-200 bg-ivory/40 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="font-bold text-royal-900">${rec.code}</span>
+                <span class="text-xs text-slate-500 ml-2">ผู้รับ: ${rec.customer} • ${rec.carrier}</span>
+              </div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">${rec.status}</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-sm">
+              <select data-adm-trk-status="${code}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white">
+                <option value="รับคำสั่งซื้อแล้ว (รอตรวจสอบ)" ${rec.status.includes('รับคำสั่งซื้อ') ? 'selected' : ''}>รับคำสั่งซื้อแล้ว</option>
+                <option value="กำลังแพ็คสินค้า" ${rec.status === 'กำลังแพ็คสินค้า' ? 'selected' : ''}>กำลังแพ็คสินค้า</option>
+                <option value="อยู่ระหว่างจัดส่ง" ${rec.status === 'อยู่ระหว่างจัดส่ง' ? 'selected' : ''}>อยู่ระหว่างจัดส่ง</option>
+                <option value="กำลังนำจ่ายพัสดุ" ${rec.status === 'กำลังนำจ่ายพัสดุ' ? 'selected' : ''}>กำลังนำจ่ายพัสดุ</option>
+                <option value="จัดส่งสำเร็จแล้ว" ${rec.status === 'จัดส่งสำเร็จแล้ว' ? 'selected' : ''}>จัดส่งสำเร็จแล้ว</option>
+              </select>
+              <input type="text" data-adm-trk-note="${code}" placeholder="เพิ่มข้อความไทม์ไลน์ (ไม่บังคับ)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white" />
+              <button type="button" data-adm-trk-save="${code}" class="px-4 py-2 rounded-xl bg-royal-900 text-gold-200 font-semibold hover:bg-royal-800">อัปเดตสถานะ</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      box.querySelectorAll('[data-adm-trk-save]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const code = btn.getAttribute('data-adm-trk-save');
+          const rec = TRACKING_DB[code];
+          if (!rec) return;
+          rec.status = box.querySelector(`[data-adm-trk-status="${code}"]`).value;
+          const note = box.querySelector(`[data-adm-trk-note="${code}"]`).value.trim();
+          if (note) {
+            rec.steps.push({ title: note, time: 'อัปเดตล่าสุดเมื่อสักครู่', done: true });
+          }
+          saveDemoData();
+          renderAdminTracking();
+          if ((document.getElementById('tracking-input').value.trim().toUpperCase() || state.activeTrackingCode) === code) {
+            renderTracking(code);
+          }
+          showToast(`อัปเดตพัสดุ ${code} แล้ว`);
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadDemoData();
+      renderHeroShortcuts();
+      renderCategoryTabs();
+      renderProducts();
+      renderCart();
+      renderReviews();
+      renderTracking(state.activeTrackingCode);
+
+      populateUploadSelect();
+
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+
+      const searchInput = document.getElementById('search-input');
+      const clearSearchBtn = document.getElementById('clear-search-btn');
+      searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        clearSearchBtn.classList.toggle('hidden', !state.searchQuery);
+        renderProducts();
+      });
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        state.searchQuery = '';
+        clearSearchBtn.classList.add('hidden');
+        renderProducts();
+      });
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sortBy = e.target.value;
+        renderProducts();
+      });
+      document.getElementById('reset-filters-btn').addEventListener('click', () => {
+        state.activeCategory = 'all';
+        state.searchQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderCategoryTabs();
+        renderProducts();
+      });
+
+      const cartOverlay = document.getElementById('cart-overlay');
+      const openCart = () => cartOverlay.classList.remove('hidden');
+      const closeCart = () => cartOverlay.classList.add('hidden');
+      document.getElementById('cart-toggle-btn').addEventListener('click', openCart);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCart);
+      document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+
+
+
+      const prodModal = document.getElementById('product-modal');
+      const closeProdModal = () => {
+        prodModal.classList.add('hidden');
+        prodModal.classList.remove('flex');
+      };
+      document.getElementById('close-product-modal').addEventListener('click', closeProdModal);
+      document.getElementById('product-modal-backdrop').addEventListener('click', closeProdModal);
+
+      const checkoutModal = document.getElementById('checkout-modal');
+      const openCheckout = () => {
+        closeCart();
+        checkoutModal.classList.remove('hidden');
+        checkoutModal.classList.add('flex');
+      };
+      const closeCheckout = () => {
+        checkoutModal.classList.add('hidden');
+        checkoutModal.classList.remove('flex');
+      };
+      document.getElementById('checkout-btn').addEventListener('click', openCheckout);
+      document.getElementById('close-checkout-modal').addEventListener('click', closeCheckout);
+      document.getElementById('checkout-modal-backdrop').addEventListener('click', closeCheckout);
+
+      document.getElementById('checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const custName = document.getElementById('cust-name').value.trim();
+        const custPhone = document.getElementById('cust-phone').value.trim();
+        const custAddress = document.getElementById('cust-address').value.trim();
+        const paymentEl = document.querySelector('input[name="paymentMethod"]:checked');
+        const paymentMethod = paymentEl ? paymentEl.value : 'โอนเงิน / พร้อมเพย์ QR';
+        const { shipping, total } = calculateTotals();
+        const orderItems = state.cart.map(ci => {
+          const prod = PRODUCTS.find(p => p.id === ci.productId);
+          return {
+            name: prod ? prod.name : ci.productId,
+            backing: ci.backing,
+            qty: ci.qty,
+            price: prod ? prod.price : 0
+          };
+        });
+        const newCode = 'TH' + Math.floor(2000 + Math.random() * 7999);
+        ORDERS.unshift({
+          orderCode: newCode,
+          createdAt: 'เมื่อสักครู่',
+          customerName: custName,
+          phone: custPhone,
+          address: custAddress,
+          paymentMethod,
+          items: orderItems,
+          shipping,
+          total
+        });
+        TRACKING_DB[newCode] = {
+          code: newCode,
+          customer: custName,
+          status: 'รับคำสั่งซื้อแล้ว (รอตรวจสอบ)',
+          carrier: 'ไปรษณีย์ไทย EMS',
+          steps: [
+            { title: 'ได้รับคำสั่งซื้อเรียบร้อยแล้ว (ต้นแบบ)', time: 'เมื่อสักครู่', done: true },
+            { title: 'รอการอัปเดตหลักฐานการชำระเงิน', time: 'รอดำเนินการ', done: false }
+          ]
+        };
+        state.cart = [];
+        saveDemoData();
+        renderCart();
+        closeCheckout();
+        document.getElementById('tracking-input').value = newCode;
+        renderTracking(newCode);
+        document.getElementById('tracking').scrollIntoView({ behavior: 'smooth' });
+        showToast(`สร้างคำสั่งซื้อทดสอบสำเร็จ! รหัสติดตาม: ${newCode}`);
+      });
+
+      document.getElementById('tracking-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        renderTracking(document.getElementById('tracking-input').value);
+      });
+      document.querySelectorAll('.sample-track-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const code = btn.getAttribute('data-sample-track');
+          document.getElementById('tracking-input').value = code;
+          renderTracking(code);
+        });
+      });
+
+      const reviewModal = document.getElementById('review-modal');
+      const closeReviewModal = () => {
+        reviewModal.classList.add('hidden');
+        reviewModal.classList.remove('flex');
+      };
+      document.getElementById('open-review-modal-btn').addEventListener('click', () => {
+        reviewModal.classList.remove('hidden');
+        reviewModal.classList.add('flex');
+      });
+      document.getElementById('close-review-modal').addEventListener('click', closeReviewModal);
+      document.getElementById('review-modal-backdrop').addEventListener('click', closeReviewModal);
+      document.getElementById('review-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        state.reviews.unshift({
+          id: Date.now(),
+          name: document.getElementById('rev-name').value.trim(),
+          rating: Number(document.getElementById('rev-rating').value),
+          text: document.getElementById('rev-text').value.trim(),
+          date: 'วันนี้'
+        });
+        saveDemoData();
+        renderReviews();
+        e.target.reset();
+        closeReviewModal();
+        showToast('เพิ่มรีวิวของคุณเรียบร้อยแล้ว');
+      });
+
+      const uploadModal = document.getElementById('upload-modal');
+      const openUpload = () => {
+        uploadModal.classList.remove('hidden');
+        uploadModal.classList.add('flex');
+      };
+      const closeUpload = () => {
+        uploadModal.classList.add('hidden');
+        uploadModal.classList.remove('flex');
+      };
+      document.getElementById('open-upload-modal-nav').addEventListener('click', openUpload);
+      document.getElementById('open-upload-modal-mobile').addEventListener('click', openUpload);
+      document.getElementById('open-upload-modal-hero').addEventListener('click', openUpload);
+      document.getElementById('close-upload-modal').addEventListener('click', closeUpload);
+      document.getElementById('done-upload-btn').addEventListener('click', closeUpload);
+      document.getElementById('upload-modal-backdrop').addEventListener('click', closeUpload);
+
+      function handleImageUpload(inputEl, onLoad) {
+        inputEl.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => onLoad(ev.target.result);
+          reader.readAsDataURL(file);
+        });
+      }
+
+      handleImageUpload(document.getElementById('upload-logo-input'), (url) => {
+        document.getElementById('brand-logo-box').innerHTML = `<img src="${url}" alt="โลโก้ร้าน" class="w-full h-full object-cover" />`;
+        showToast('อัปเดตโลโก้ร้านเรียบร้อยแล้ว');
+      });
+
+      handleImageUpload(document.getElementById('upload-banner-input'), (url) => {
+        const banner = document.getElementById('hero-custom-banner');
+        banner.style.backgroundImage = `url(${url})`;
+        banner.classList.remove('hidden');
+        showToast('อัปเดตภาพแบนเนอร์เรียบร้อยแล้ว');
+      });
+
+      handleImageUpload(document.getElementById('upload-product-input'), (url) => {
+        const pid = document.getElementById('upload-product-select').value;
+        state.customImages[pid] = url;
+        saveDemoData();
+        renderProducts();
+        renderCart();
+        showToast('อัปเดตภาพสินค้าเรียบร้อยแล้ว');
+      });
+
+      // Admin Auth & Modal Logic
+      const adminModal = document.getElementById('admin-modal');
+      const adminLoginModal = document.getElementById('admin-login-modal');
+      const adminPinInput = document.getElementById('admin-pin-input');
+      const adminLoginError = document.getElementById('admin-login-error');
+      let pendingNewProdImage = null;
+
+      const admProdImgInput = document.getElementById('adm-prod-img');
+      const admProdImgLabel = document.getElementById('adm-prod-img-label');
+      admProdImgInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          pendingNewProdImage = ev.target.result;
+          admProdImgLabel.textContent = 'เลือกรูปแล้ว: ' + file.name;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      const switchAdminTab = (tab) => {
+        state.activeAdminTab = tab;
+        ['products', 'categories', 'orders', 'tracking'].forEach(t => {
+          document.getElementById(`admin-panel-${t}`).classList.toggle('hidden', t !== tab);
+          const btn = document.querySelector(`[data-admin-tab="${t}"]`);
+          if (t === tab) {
+            btn.classList.add('border-gold-500', 'text-royal-900', 'bg-white', 'font-semibold');
+            btn.classList.remove('border-transparent', 'text-slate-500', 'font-medium');
+          } else {
+            btn.classList.remove('border-gold-500', 'text-royal-900', 'bg-white', 'font-semibold');
+            btn.classList.add('border-transparent', 'text-slate-500', 'font-medium');
+          }
+        });
+      };
+
+      const openAdminPanelDirectly = () => {
+        populateAdminCategorySelect();
+        renderAdminProducts();
+        renderAdminCategories();
+        renderAdminOrders();
+        renderAdminTracking();
+        switchAdminTab(state.activeAdminTab);
+        adminModal.classList.remove('hidden');
+        adminModal.classList.add('flex');
+      };
+
+      const requestAdminAccess = () => {
+        if (state.isAdminAuthenticated) {
+          openAdminPanelDirectly();
+          return;
+        }
+        adminPinInput.value = '';
+        adminLoginError.classList.add('hidden');
+        adminLoginModal.classList.remove('hidden');
+        adminLoginModal.classList.add('flex');
+        setTimeout(() => adminPinInput.focus(), 50);
+      };
+
+      const closeAdminLogin = () => {
+        adminLoginModal.classList.add('hidden');
+        adminLoginModal.classList.remove('flex');
+      };
+
+      const closeAdminModal = () => {
+        adminModal.classList.add('hidden');
+        adminModal.classList.remove('flex');
+      };
+
+      document.getElementById('open-admin-modal-nav').addEventListener('click', requestAdminAccess);
+      document.getElementById('open-admin-modal-mobile').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+        requestAdminAccess();
+      });
+      document.getElementById('close-admin-login').addEventListener('click', closeAdminLogin);
+      document.getElementById('admin-login-backdrop').addEventListener('click', closeAdminLogin);
+
+      document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (adminPinInput.value.trim() === ADMIN_PIN) {
+          state.isAdminAuthenticated = true;
+          closeAdminLogin();
+          openAdminPanelDirectly();
+          showToast('เข้าสู่ระบบหลังบ้านสำเร็จ');
+        } else {
+          adminLoginError.classList.remove('hidden');
+        }
+      });
+
+      document.getElementById('admin-logout-btn').addEventListener('click', () => {
+        state.isAdminAuthenticated = false;
+        closeAdminModal();
+        showToast('ออกจากระบบหลังบ้านแล้ว');
+      });
+
+      document.getElementById('close-admin-modal').addEventListener('click', closeAdminModal);
+      document.getElementById('admin-modal-backdrop').addEventListener('click', closeAdminModal);
+
+      document.querySelectorAll('[data-admin-tab]').forEach(btn => {
+        btn.addEventListener('click', () => switchAdminTab(btn.getAttribute('data-admin-tab')));
+      });
+
+      document.getElementById('admin-add-product-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cat = document.getElementById('adm-prod-cat').value || 'gold';
+        const backing = document.getElementById('adm-prod-backing').value || 'แบบหมุด';
+        const prefix = { gold: 'g', blue: 'b', purple: 'p', sky: 's', silver: 'v' }[cat] || 'c';
+        const newId = prefix + Date.now().toString().slice(-4);
+        const newProd = {
+          id: newId,
+          category: cat,
+          backing: backing,
+          name: document.getElementById('adm-prod-name').value.trim(),
+          price: Math.max(1, Number(document.getElementById('adm-prod-price').value || 450)),
+          popular: 90,
+          badge: document.getElementById('adm-prod-badge').value.trim() || backing,
+          desc: document.getElementById('adm-prod-desc').value.trim() || `เหรียญที่ระลึก (${backing}) สำหรับประดับชุดข้าราชการเกรดพรีเมียม`
+        };
+        if (pendingNewProdImage) {
+          state.customImages[newId] = pendingNewProdImage;
+          pendingNewProdImage = null;
+          admProdImgLabel.textContent = 'เลือกรูปสินค้า (ไม่บังคับ)';
+        }
+        PRODUCTS.unshift(newProd);
+        saveDemoData();
+        e.target.reset();
+        populateAdminCategorySelect();
+        renderAdminProducts();
+        renderHeroShortcuts();
+        renderCategoryTabs();
+        renderProducts();
+        populateUploadSelect();
+        showToast(`เพิ่มสินค้า "${newProd.name}" (${backing}) แล้ว`);
+      });
+
+      document.getElementById('admin-add-cat-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('adm-cat-name').value.trim();
+        const color = document.getElementById('adm-cat-color').value || '#C59632';
+        if (!name) return;
+        const newCat = {
+          id: 'cat_' + Date.now().toString().slice(-5),
+          name,
+          short: name.length > 10 ? name.slice(0, 10) : name,
+          ribbonColor: color,
+          accent: '#F4E6BE',
+          stripe: '#1A202C'
+        };
+        CATEGORIES.push(newCat);
+        saveDemoData();
+        e.target.reset();
+        renderAdminCategories();
+        populateAdminCategorySelect();
+        renderHeroShortcuts();
+        renderCategoryTabs();
+        showToast(`เพิ่มหมวดหมู่ "${name}" แล้ว`);
+      });
+
+      document.getElementById('admin-reset-btn').addEventListener('click', () => {
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        CATEGORIES = JSON.parse(JSON.stringify(DEFAULT_CATEGORIES));
+        PRODUCTS = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+        ORDERS = JSON.parse(JSON.stringify(DEFAULT_ORDERS));
+        state.customImages = {};
+        state.reviews = [...INITIAL_REVIEWS];
+        Object.keys(TRACKING_DB).forEach(k => delete TRACKING_DB[k]);
+        Object.assign(TRACKING_DB, JSON.parse(JSON.stringify(DEFAULT_TRACKING_DB)));
+        populateAdminCategorySelect();
+        renderAdminProducts();
+        renderAdminCategories();
+        renderAdminOrders();
+        renderAdminTracking();
+        renderHeroShortcuts();
+        renderCategoryTabs();
+        renderProducts();
+        renderCart();
+        renderReviews();
+        renderTracking(state.activeTrackingCode);
+        populateUploadSelect();
+        showToast('รีเซ็ตข้อมูลกลับเป็นค่าเริ่มต้นแล้ว');
+      });
+    });
+  </script>
+</body>
+</html>
